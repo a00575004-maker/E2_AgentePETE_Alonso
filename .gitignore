@@ -1,0 +1,18 @@
+# Qt / C++ generated files
+build/
+*.o
+*.obj
+*.exe
+*.dll
+*.user
+*.stash
+Makefile
+Makefile.Debug
+Makefile.Release
+.qmake.stash
+
+# OS / editor
+.DS_Store
+.vscode/
+
+desktop.ini
